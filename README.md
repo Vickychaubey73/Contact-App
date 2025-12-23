@@ -1,3 +1,1 @@
-## Application Screenshot
-
-![Contact App](Screenshots1.png)
+![Contact App](image1.png)
